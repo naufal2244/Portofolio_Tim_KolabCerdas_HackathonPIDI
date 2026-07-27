@@ -21,3 +21,26 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Internal Docs & Concepts
+/AIImplementation.md
+/AI_ENGINE_WORKFLOW.md
+/ARSITEKTUR_TEKNIK_AI_KOLADI.md
+/BriefPipelineDocumentation.md
+/CARA_KERJA_AI_KOLADI.md
+/docker.md
+/konteks AI.md
+/script.md
+
+# Database Dump & Temp Garbage Files
+/Koladi.sql
+/et --hard *
+
+# Internal Archives & Test Reports
+/archive/
+/playwright-report/
+/test-results/
+
+# Laravel Storage & Uploads
+/storage/app/public/*
+!/storage/app/public/.gitignore
